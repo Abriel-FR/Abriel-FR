@@ -15,38 +15,50 @@
 
 ---
 
-### About
+## About
 
-I'm particularly interested in IT infrastructure, system administration, automation and tool development.
+I'm interested in IT infrastructure, system administration, networking and automation.
 
-I enjoy turning real-world challenges into practical solutions, exploring new technologies and building personal projects.
+I enjoy understanding complex systems, exploring new technologies and turning technical challenges into practical solutions. I particularly value experimentation, continuous learning and building tools that solve real-world problems.
 
-Beyond technology: video games, heroic fantasy and endless curiosity.
+Outside of technology, I'm passionate about video games, heroic fantasy and science fiction.
 
-### Projects
+---
 
-A selection of personal projects focused on technology and experimentation.
+## Projects
 
-**HubWarden**
-A centralized dashboard for Windows PC health and cybersecurity monitoring.
+Personal projects focused on technical exploration, problem-solving and software development.
 
-**PacketWatch**
-A network diagnostics and analysis tool.
+| Project | Description |
+|:---|:---|
+| **HubWarden** | A centralized dashboard for Windows PC health and cybersecurity monitoring. |
+| **PacketWatch** | A network diagnostics and analysis tool focused on connectivity troubleshooting. |
 
-More experiments and projects are to come !
+More projects and experiments are currently in the works.
 
-### Interests
+---
 
-- IT infrastructure & system administration
-- Networking & cybersecurity
-- Automation & tool development
-- Video games & game design
-- Fantasy, science fiction & fictional worlds
+## Interests
 
-### Languages
+| Area | Topics |
+|:---|:---|
+| **IT Infrastructure** | System administration, architecture and operating environments |
+| **Networking** | Network technologies, diagnostics and cybersecurity |
+| **Development** | Automation, scripting and tool development |
+| **Gaming** | Video games, game mechanics and game design |
+| **Creative Worlds** | Heroic fantasy, science fiction and fictional universes |
 
-- 🇫🇷 French — Native
-- 🇬🇧 English — Fluent
+---
+
+<p align="center">
+  <sub>Curiosity drives exploration. Exploration drives learning.</sub>
+</p>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  🇫🇷 French &nbsp;&nbsp; | &nbsp;&nbsp; 🇬🇧 English
+</p>
 
 ---
 
