@@ -57,7 +57,11 @@ More projects and experiments are currently in the works.
 <h3 align="center">Languages</h3>
 
 <p align="center">
-  🇫🇷 French &nbsp;&nbsp; | &nbsp;&nbsp; 🇬🇧 English
+  <img src="https://flagcdn.com/24x18/fr.png" width="24" height="18" alt="French" />
+  &nbsp; French
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://flagcdn.com/24x18/gb.png" width="24" height="18" alt="English" />
+  &nbsp; English
 </p>
 
 ---
