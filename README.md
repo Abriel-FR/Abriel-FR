@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Abriel_FR profile banner" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/TECH-00C8F0?style=flat-square&labelColor=111B29" />
   <img src="https://img.shields.io/badge/AUTOMATION-3979BD?style=flat-square&labelColor=111B29" />
   <img src="https://img.shields.io/badge/GAMING-A31054?style=flat-square&labelColor=111B29" />
